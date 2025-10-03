@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Logs on atproto.berlin</title>
+    <link>atproto.berlin/logs/</link>
+    <description>Recent content in Logs on atproto.berlin</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 26 Jan 2023 22:35:48 +0100</lastBuildDate><atom:link href="atproto.berlin/logs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2023 01 26</title>
+      <link>atproto.berlin/logs/2023-01-26/</link>
+      <pubDate>Thu, 26 Jan 2023 22:35:48 +0100</pubDate>
+      
+      <guid>atproto.berlin/logs/2023-01-26/</guid>
+      <description>Introduction </description>
+    </item>
+    
+    <item>
+      <title>Hello, world</title>
+      <link>atproto.berlin/logs/hello/</link>
+      <pubDate>Thu, 26 Jan 2023 00:00:00 +0000</pubDate>
+      
+      <guid>atproto.berlin/logs/hello/</guid>
+      <description>Introduction YaY</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,23 @@
+baseURL = "atproto.berlin"
+languageCode = "en-us"
+title = "atproto.berlin"
+theme="hugo-theme-nix"
+
+[menu]
+  [[menu.header]]
+    name = "logs"
+    weight = 0
+    url = "logs"
+
+  [[menu.header]]
+    name = "about"
+    weight = 1
+    url = "about"
+
+[params]
+  Name = "hi"
+  HeaderUsername = "atproto"
+  HeaderHostname = "berlin"
+  ProfilePicture = "profile.jpg" 
+  About = "atproto.berlin aims to become an event hub for enthusiasts of AT protocol based in and around Berlin."
+
